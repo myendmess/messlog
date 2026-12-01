@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-01
+
+> Life is wasted on the living.
+
+— Douglas Adams
+
 ## 2026-11-30
 
 > Where there is love there is life.
