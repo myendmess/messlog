@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-03
+
+> Life is the flower for which love is the honey.
+
+— Victor Hugo
+
 ## 2026-12-02
 
 > It's time to get real, folks. Hope and change ain't working. Hope and change is not a solution. Hope and change is not a job.
