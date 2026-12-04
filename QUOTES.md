@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-04
+
+> I always believe things are going to work out.
+
+— Francoise Sagan
+
 ## 2026-12-03
 
 > Life is the flower for which love is the honey.
