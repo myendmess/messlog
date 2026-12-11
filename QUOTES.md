@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-11
+
+> You may say I'm a dreamer, but I'm not the only one. I hope someday you'll join us. And the world will live as one.
+
+— John Lennon
+
 ## 2026-12-10
 
 > Easter is meant to be a symbol of hope, renewal, and new life.
