@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-13
+
+> We love life, not because we are used to living but because we are used to loving.
+
+— Friedrich Nietzsche
+
 ## 2026-12-12
 
 > The greatest trap in our life is not success, popularity or power, but self-rejection.
