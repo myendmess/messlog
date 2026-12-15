@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-15
+
+> The size of your success is measured by the strength of your desire; the size of your dream; and how you handle disappointment along the way.
+
+— Robert Kiyosaki
+
 ## 2026-12-14
 
 > I consider skateboarding an art form, a lifestyle and a sport. 'Action sport' would be the least offensive categorization.
