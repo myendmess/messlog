@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-17
+
+> Formal education will make you a living; self-education will make you a fortune.
+
+— Jim Rohn
+
 ## 2026-12-16
 
 > Character develops itself in the stream of life.
