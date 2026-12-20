@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-20
+
+> A good teacher can inspire hope, ignite the imagination, and instill a love of learning.
+
+— Brad Henry
+
 ## 2026-12-19
 
 > Think twice before you speak, because your words and influence will plant the seed of either success or failure in the mind of another.
