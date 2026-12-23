@@ -6,6 +6,12 @@ Every quote ever published by the [daily pipeline](README.md) — one per day, n
      first "## " heading below. Keep every heading in this intro at "#" level
      and edit entries only to fix mistakes — order is the publication record. -->
 
+## 2026-12-23
+
+> What we think determines what happens to us, so if we want to change our lives, we need to stretch our minds.
+
+— Wayne Dyer
+
 ## 2026-12-22
 
 > Success depends upon previous preparation, and without such preparation there is sure to be failure.
